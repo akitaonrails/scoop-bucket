@@ -1,12 +1,12 @@
 {
-  "version": "3.8.6",
+  "version": "3.8.7",
   "description": "Long-term, cross-session memory for AI coding agents over MCP and lifecycle hooks",
   "homepage": "https://aimemory.sh",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.6/ai-memory-windows-x86_64.zip",
-      "hash": "4b709eedf6cdc4ec8e8601df3f1214526e95000544646d1ab8999f54c59d0637"
+      "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.7/ai-memory-windows-x86_64.zip",
+      "hash": "e9578e52060f7d7d075f203fc2fa3b04be217b4515a11f11b85737a69f7583a2"
     }
   },
   "bin": "ai-memory.exe",
